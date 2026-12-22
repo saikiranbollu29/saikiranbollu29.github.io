@@ -1409,3 +1409,143 @@ body {
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+
+/* ============================================================
+   Rolling DNA/RNA Helix Animations
+   ============================================================ */
+
+/* Logo animations (nav & footer) */
+.dna-helix-group .dna-strand-1 {
+  animation: dnaRollDown 8s linear infinite;
+}
+.dna-helix-group .dna-strand-2 {
+  animation: dnaRollDown 8s linear infinite;
+  animation-delay: -2.67s;
+}
+.dna-helix-group .dna-strand-3 {
+  animation: dnaRollDown 8s linear infinite;
+  animation-delay: -5.33s;
+}
+
+.rna-strand-group .rna-strand {
+  animation: rnaRollUp 10s linear infinite;
+}
+
+.rna-strand-group .rna-bases circle {
+  animation: rnaBasePulse 2s ease-in-out infinite;
+}
+.rna-strand-group .rna-base-1 { animation-delay: 0s; }
+.rna-strand-group .rna-base-2 { animation-delay: -0.5s; }
+.rna-strand-group .rna-base-3 { animation-delay: -1s; }
+
+/* Hero animations */
+.dna-helix-hero .dna-strand-left {
+  animation: dnaRollDown 12s linear infinite;
+}
+.dna-helix-hero .dna-strand-right {
+  animation: dnaRollDown 12s linear infinite;
+  animation-delay: -4s;
+}
+
+.dna-helix-hero .dna-pairs line {
+  animation: heroPairFlow 3s ease-in-out infinite;
+}
+.dna-helix-hero .hero-bp-1 { animation-delay: 0s; }
+.dna-helix-hero .hero-bp-2 { animation-delay: -0.5s; }
+.dna-helix-hero .hero-bp-3 { animation-delay: -1s; }
+.dna-helix-hero .hero-bp-4 { animation-delay: -1.5s; }
+.dna-helix-hero .hero-bp-5 { animation-delay: -2s; }
+.dna-helix-hero .hero-bp-6 { animation-delay: -2.5s; }
+
+.rna-strand-hero .rna-strand {
+  animation: rnaRollUp 14s linear infinite;
+}
+
+.rna-strand-hero .rna-bases circle {
+  animation: rnaBasePulse 2.5s ease-in-out infinite;
+}
+.rna-strand-hero .hero-rna-base-1 { animation-delay: 0s; }
+.rna-strand-hero .hero-rna-base-2 { animation-delay: -0.4s; }
+.rna-strand-hero .hero-rna-base-3 { animation-delay: -0.8s; }
+.rna-strand-hero .hero-rna-base-4 { animation-delay: -1.2s; }
+.rna-strand-hero .hero-rna-base-5 { animation-delay: -1.6s; }
+
+/* Footer logo animations */
+.footer-logo .dna-strand-1 {
+  animation: dnaRollDown 8s linear infinite;
+}
+.footer-logo .dna-strand-2 {
+  animation: dnaRollDown 8s linear infinite;
+  animation-delay: -2.67s;
+}
+.footer-logo .dna-strand-3 {
+  animation: dnaRollDown 8s linear infinite;
+  animation-delay: -5.33s;
+}
+
+.footer-logo .rna-strand {
+  animation: rnaRollUp 10s linear infinite;
+}
+
+.footer-logo .rna-bases circle {
+  animation: rnaBasePulse 2s ease-in-out infinite;
+}
+.footer-logo .rna-base-1 { animation-delay: 0s; }
+.footer-logo .rna-base-2 { animation-delay: -0.5s; }
+.footer-logo .rna-base-3 { animation-delay: -1s; }
+
+/* Keyframes for rolling animations */
+@keyframes dnaRollDown {
+  0% {
+    stroke-dashoffset: 0;
+    transform: translateY(0);
+  }
+  100% {
+    stroke-dashoffset: 1000;
+    transform: translateY(0);
+  }
+}
+
+@keyframes rnaRollUp {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -1000;
+  }
+}
+
+@keyframes heroPairFlow {
+  0%, 100% {
+    opacity: 0.3;
+    stroke-width: 1.5;
+  }
+  50% {
+    opacity: 0.9;
+    stroke-width: 2.5;
+    stroke: var(--accent-primary);
+  }
+}
+
+@keyframes rnaBasePulse {
+  0%, 100% {
+    r: 2.5;
+    opacity: 0.6;
+  }
+  50% {
+    r: 4;
+    opacity: 1;
+  }
+}
+
+/* Logo hover spin animation */
+@keyframes logoSpin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+.nav-logo:hover .logo-mark,
+.footer-logo:hover .logo-mark {
+  animation: logoSpin 0.6s ease;
+}
