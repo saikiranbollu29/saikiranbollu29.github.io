@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="biosainfo - Bioinformatics portfolio showcasing projects, research, and ideas at the intersection of biology and computation">
+    <title>biosainfo | Bioinformatics Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-pattern" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="#" class="nav-logo" aria-label="biosainfo home">
+            <svg class="logo-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <defs>
+                    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="var(--accent-primary)"/>
+                        <stop offset="100%" stop-color="var(--accent-secondary)"/>
+                    </linearGradient>
+                </defs>
+                <!-- DNA double helix -->
+                <path class="helix-strand-1" d="M12 6 Q18 6 18 12 Q18 18 12 18 Q6 18 6 12 Q6 6 12 6" stroke="url(#logoGradient)" stroke-width="2.5" fill="none"/>
+                <path class="helix-strand-2" d="M12 18 Q18 18 18 24 Q18 30 12 30 Q6 30 6 24 Q6 18 12 18" stroke="url(#logoGradient)" stroke-width="2.5" fill="none"/>
+                <path class="helix-strand-3" d="M12 30 Q18 30 18 36 Q18 42 12 42 Q6 42 6 36 Q6 30 12 30" stroke="url(#logoGradient)" stroke-width="2.5" fill="none"/>
+                <!-- Code brackets connecting helices -->
+                <path class="bracket-left" d="M10 10 L6 12 L10 14" stroke="var(--accent-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="bracket-right" d="M38 10 L42 12 L38 14" stroke="var(--accent-secondary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="bracket-left-2" d="M10 34 L6 36 L10 38" stroke="var(--accent-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="bracket-right-2" d="M38 34 L42 36 L38 38" stroke="var(--accent-secondary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Base pairs -->
+                <g class="base-pairs" stroke="var(--text-muted)" stroke-width="1.5">
+                    <line x1="12" y1="9" x2="12" y2="15"/>
+                    <line x1="12" y1="21" x2="12" y2="27"/>
+                    <line x1="12" y1="33" x2="12" y2="39"/>
+                </g>
+            </svg>
+            <span class="logo-text">biosainfo</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#ideas">Ideas</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+            <span class="hamburger"></span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <div class="hero-content">
+            <p class="hero-tag" aria-label="Bioinformatics portfolio">
+                <span class="tag-dot" aria-hidden="true"></span>
+                Bioinformatics • Computational Biology • Data Science
+            </p>
+            <h1 class="hero-title">
+                Turning biological data
+                <br>
+                <span class="hero-highlight">into discoveries</span>
+            </h1>
+            <p class="hero-subtitle">
+                I build computational tools and pipelines for genomics, transcriptomics,
+                and multi-omics analysis. Explore my projects and research ideas below.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M21 13v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10"/>
+                        <polyline points="17 8 22 3 17 3"/>
+                    </svg>
+                    View Projects
+                </a>
+                <a href="#ideas" class="btn btn-secondary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                    Research Ideas
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-value" data-count="24">0</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" data-count="8">0</span>
+                    <span class="stat-label">Pipelines</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" data-count="12">0</span>
+                    <span class="stat-label">Publications</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" data-count="5">0</span>
+                    <span class="stat-label">Years Exp</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+            <div class="dna-animation">
+                <svg class="dna-svg" viewBox="0 0 200 400" fill="none">
+                    <defs>
+                        <linearGradient id="dnaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="var(--accent-primary)"/>
+                            <stop offset="50%" stop-color="var(--accent-tertiary)"/>
+                            <stop offset="100%" stop-color="var(--accent-secondary)"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Left strand -->
+                    <path class="dna-strand dna-strand-left" d="M60 20 Q100 20 100 100 Q100 180 60 180 Q20 180 20 100 Q20 20 60 20 Q100 20 100 100 Q100 180 60 180 Q20 180 20 100 Q20 20 60 20" stroke="url(#dnaGradient)" stroke-width="3" fill="none"/>
+                    <!-- Right strand -->
+                    <path class="dna-strand dna-strand-right" d="M140 60 Q180 60 180 140 Q180 220 140 220 Q100 220 100 140 Q100 60 140 60 Q180 60 180 140 Q180 220 140 220 Q100 220 100 140 Q100 60 140 60" stroke="url(#dnaGradient)" stroke-width="3" fill="none"/>
+                    <!-- Base pairs -->
+                    <g class="dna-pairs" stroke="var(--text-muted)" stroke-width="1.5" opacity="0.6">
+                        <line x1="60" y1="50" x2="140" y2="50"/>
+                        <line x1="60" y1="90" x2="140" y2="90"/>
+                        <line x1="60" y1="130" x2="140" y2="130"/>
+                        <line x1="60" y1="170" x2="140" y2="170"/>
+                        <line x1="60" y1="210" x2="140" y2="210"/>
+                        <line x1="60" y1="250" x2="140" y2="250"/>
+                        <line x1="60" y1="290" x2="140" y2="290"/>
+                        <line x1="60" y1="330" x2="140" y2="330"/>
+                    </g>
+                    <!-- Floating particles -->
+                    <g class="dna-particles">
+                        <circle cx="30" cy="80" r="2" fill="var(--accent-primary)" opacity="0.5"/>
+                        <circle cx="170" cy="120" r="3" fill="var(--accent-secondary)" opacity="0.5"/>
+                        <circle cx="40" cy="200" r="1.5" fill="var(--accent-tertiary)" opacity="0.5"/>
+                        <circle cx="160" cy="280" r="2.5" fill="var(--accent-primary)" opacity="0.5"/>
+                        <circle cx="25" cy="320" r="2" fill="var(--accent-secondary)" opacity="0.5"/>
+                        <circle cx="175" cy="360" r="3" fill="var(--accent-tertiary)" opacity="0.5"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Projects Section -->
+        <section id="projects" class="section projects" aria-labelledby="projects-heading">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Featured Work</span>
+                    <h2 id="projects-heading" class="section-title">Selected Projects</h2>
+                    <p class="section-description">Open-source tools, analysis pipelines, and computational methods for biological data</p>
+                </header>
+                <div class="projects-grid" role="list">
+                    <!-- Project 1 -->
+                    <article class="project-card" role="listitem">
+                        <div class="project-visual">
+                            <svg viewBox="0 0 200 120" fill="none" aria-hidden="true">
+                                <rect x="20" y="20" width="160" height="80" rx="8" fill="var(--card-bg)" stroke="var(--border-color)"/>
+                                <path d="M40 60 Q60 40 80 60 Q100 80 120 50 Q140 20 160 60" stroke="var(--accent-primary)" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                <circle cx="80" cy="60" r="4" fill="var(--accent-primary)"/>
+                                <circle cx="120" cy="50" r="4" fill="var(--accent-secondary)"/>
+                                <text x="100" y="100" font-family="JetBrains Mono" font-size="8" fill="var(--text-muted)" text-anchor="middle">RNA-seq pipeline</text>
+                            </svg>
+                            <span class="project-badge">Pipeline</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">RNA-seq Analysis Pipeline</h3>
+                            <p class="project-description">End-to-end differential expression analysis with QC, alignment, quantification, and statistical testing. Supports bulk and single-cell data.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Nextflow</span>
+                                <span class="tech-tag">DESeq2</span>
+                                <span class="tech-tag">STAR</span>
+                                <span class="tech-tag">Salmon</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View on GitHub">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.304-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                    Code
+                                </a>
+                                <a href="#" class="project-link" aria-label="Read documentation">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                    Docs
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card" role="listitem">
+                        <div class="project-visual">
+                            <svg viewBox="0 0 200 120" fill="none" aria-hidden="true">
+                                <rect x="20" y="20" width="160" height="80" rx="8" fill="var(--card-bg)" stroke="var(--border-color)"/>
+                                <circle cx="60" cy="60" r="20" fill="none" stroke="var(--accent-secondary)" stroke-width="2"/>
+                                <circle cx="140" cy="60" r="20" fill="none" stroke="var(--accent-primary)" stroke-width="2"/>
+                                <path d="M80 60 Q100 40 120 60" stroke="var(--accent-tertiary)" stroke-width="2" fill="none"/>
+                                <circle cx="60" cy="60" r="6" fill="var(--accent-secondary)"/>
+                                <circle cx="140" cy="60" r="6" fill="var(--accent-primary)"/>
+                                <text x="100" y="100" font-family="JetBrains Mono" font-size="8" fill="var(--text-muted)" text-anchor="middle">variant calling</text>
+                            </svg>
+                            <span class="project-badge">Tool</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Variant Calling Toolkit</h3>
+                            <p class="project-description">Modular variant detection and annotation framework supporting germline, somatic, and structural variants with automated reporting.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">GATK</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">VEP</span>
+                                <span class="tech-tag">Snakemake</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View on GitHub">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.304-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                    Code
+                                </a>
+                                <a href="#" class="project-link" aria-label="Read documentation">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                    Docs
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card" role="listitem">
+                        <div class="project-visual">
+                            <svg viewBox="0 0 200 120" fill="none" aria-hidden="true">
+                                <rect x="20" y="20" width="160" height="80" rx="8" fill="var(--card-bg)" stroke="var(--border-color)"/>
+                                <g fill="var(--accent-primary)">
+                                    <rect x="40" y="45" width="12" height="40" rx="2"/>
+                                    <rect x="60" y="35" width="12" height="50" rx="2"/>
+                                    <rect x="80" y="55" width="12" height="30" rx="2"/>
+                                    <rect x="100" y="25" width="12" height="60" rx="2"/>
+                                    <rect x="120" y="40" width="12" height="45" rx="2"/>
+                                </g>
+                                <g fill="var(--accent-secondary)" opacity="0.6">
+                                    <rect x="40" y="45" width="12" height="20" rx="2"/>
+                                    <rect x="60" y="35" width="12" height="25" rx="2"/>
+                                    <rect x="80" y="55" width="12" height="15" rx="2"/>
+                                    <rect x="100" y="25" width="12" height="30" rx="2"/>
+                                    <rect x="120" y="40" width="12" height="22" rx="2"/>
+                                </g>
+                                <text x="100" y="100" font-family="JetBrains Mono" font-size="8" fill="var(--text-muted)" text-anchor="middle">multi-omics integration</text>
+                            </svg>
+                            <span class="project-badge">Analysis</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Multi-Omics Integration</h3>
+                            <p class="project-description">Unified framework for integrating transcriptomics, proteomics, and metabolomics data with pathway enrichment and network visualization.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">R</span>
+                                <span class="tech-tag">MOFA</span>
+                                <span class="tech-tag">WGCNA</span>
+                                <span class="tech-tag">Shiny</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View on GitHub">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.304-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                    Code
+                                </a>
+                                <a href="#" class="project-link" aria-label="Read documentation">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                    Docs
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card" role="listitem">
+                        <div class="project-visual">
+                            <svg viewBox="0 0 200 120" fill="none" aria-hidden="true">
+                                <rect x="20" y="20" width="160" height="80" rx="8" fill="var(--card-bg)" stroke="var(--border-color)"/>
+                                <path d="M50 90 L50 40 Q100 10 150 40 L150 90" stroke="var(--accent-primary)" stroke-width="3" fill="none" stroke-linecap="round"/>
+                                <path d="M70 70 Q100 30 130 70" stroke="var(--accent-secondary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="5,5"/>
+                                <circle cx="100" cy="40" r="6" fill="var(--accent-tertiary)"/>
+                                <circle cx="100" cy="40" r="12" fill="none" stroke="var(--accent-tertiary)" stroke-width="1" stroke-dasharray="3,3"/>
+                                <text x="100" y="100" font-family="JetBrains Mono" font-size="8" fill="var(--text-muted)" text-anchor="middle">phylogenetic analysis</text>
+                            </svg>
+                            <span class="project-badge">Research</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Phylogenomic Analysis Suite</h3>
+                            <p class="project-description">Automated phylogenomic pipeline for species tree inference, ortholog detection, and evolutionary rate analysis across large genomic datasets.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">IQ-TREE</span>
+                                <span class="tech-tag">OrthoFinder</span>
+                                <span class="tech-tag">PAML</span>
+                                <span class="tech-tag">Nextflow</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View on GitHub">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.304-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                    Code
+                                </a>
+                                <a href="#" class="project-link" aria-label="Read documentation">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                    Docs
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ideas Section -->
+        <section id="ideas" class="section ideas" aria-labelledby="ideas-heading">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Research Ideas</span>
+                    <h2 id="ideas-heading" class="section-title">Concepts & Explorations</h2>
+                    <p class="section-description">Early-stage ideas, literature-inspired hypotheses, and computational approaches I'm exploring</p>
+                </header>
+                <div class="ideas-grid" role="list">
+                    <article class="idea-card" role="listitem">
+                        <div class="idea-icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="idea-title">Spatial Transcriptomics Deconvolution</h3>
+                        <p class="idea-description">Developing a probabilistic framework to deconvolve cell-type compositions from spatial transcriptomics spots using reference scRNA-seq atlases, incorporating spatial autocorrelation priors.</p>
+                        <div class="idea-tags">
+                            <span class="idea-tag">Bayesian</span>
+                            <span class="idea-tag">Spatial Stats</span>
+                            <span class="idea-tag">scRNA-seq</span>
+                        </div>
+                        <span class="idea-status status-exploring">Exploring</span>
+                    </article>
+
+                    <article class="idea-card" role="listitem">
+                        <div class="idea-icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h3 class="idea-title">Real-time Variant Prioritization</h3>
+                        <p class="idea-description">Building a streaming pipeline for clinical variant interpretation that updates pathogenicity predictions as new population frequency and functional data become available.</p>
+                        <div class="idea-tags">
+                            <span class="idea-tag">Streaming</span>
+                            <span class="idea-tag">Clinical</span>
+                            <span class="idea-tag">ACMG</span>
+                        </div>
+                        <span class="idea-status status-prototype">Prototyping</span>
+                    </article>
+
+                    <article class="idea-card" role="listitem">
+                        <div class="idea-icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                                <path d="M8 21h8"/>
+                                <path d="M12 17v4"/>
+                            </svg>
+                        </div>
+                        <h3 class="idea-title">Federated Learning for Genomics</h3>
+                        <p class="idea-description">Privacy-preserving framework for training ML models on distributed genomic datasets across institutions without sharing raw data, using secure aggregation.</p>
+                        <div class="idea-tags">
+                            <span class="idea-tag">Federated ML</span>
+                            <span class="idea-tag">Privacy</span>
+                            <span class="idea-tag">GWAS</span>
+                        </div>
+                        <span class="idea-status status-concept">Concept</span>
+                    </article>
+
+                    <article class="idea-card" role="listitem">
+                        <div class="idea-icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3 class="idea-title">CRISPR Off-target Prediction</h3>
+                        <p class="idea-description">Deep learning model for predicting CRISPR-Cas9 off-target effects using chromatin accessibility, sequence context, and epigenetic features as input modalities.</p>
+                        <div class="idea-tags">
+                            <span class="idea-tag">Deep Learning</span>
+                            <span class="idea-tag">CRISPR</span>
+                            <span class="idea-tag">Epigenomics</span>
+                        </div>
+                        <span class="idea-status status-literature">Literature Review</span>
+                    </article>
+
+                    <article class="idea-card" role="listitem">
+                        <div class="idea-icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                        </div>
+                        <h3 class="idea-title">Automated Pipeline Benchmarking</h3>
+                        <p class="idea-description">Standardized benchmarking framework for bioinformatics pipelines with containerized execution, reproducible metrics, and automated report generation across compute environments.</p>
+                        <div class="idea-tags">
+                            <span class="idea-tag">Benchmarking</span>
+                            <span class="idea-tag">Containers</span>
+                            <span class="idea-tag">Reproducibility</span>
+                        </div>
+                        <span class="idea-status status-active">Active Development</span>
+                    </article>
+
+                    <article class="idea-card" role="listitem">
+                        <div class="idea-icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <ellipse cx="12" cy="12" rx="10" ry="6"/>
+                                <path d="M8 12l2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <h3 class="idea-title">Single-cell Trajectory Inference</h3>
+                        <p class="idea-description">Comparative evaluation of trajectory inference methods on time-series single-cell data with ground truth, focusing on branching dynamics and transient states.</p>
+                        <div class="idea-tags">
+                            <span class="idea-tag">Trajectory</span>
+                            <span class="idea-tag">Time-series</span>
+                            <span class="idea-tag">Benchmarking</span>
+                        </div>
+                        <span class="idea-status status-planning">Planning</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about" aria-labelledby="about-heading">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Background</span>
+                    <h2 id="about-heading" class="section-title">About Me</h2>
+                </header>
+                <div class="about-grid">
+                    <div class="about-content">
+                        <p class="about-text">
+                            I'm a computational biologist and bioinformatician passionate about developing
+                            scalable, reproducible tools for making sense of high-dimensional biological data.
+                        </p>
+                        <p class="about-text">
+                            My work sits at the intersection of genomics, algorithm development, and
+                            software engineering. I build pipelines and tools that help researchers go
+                            from raw sequencing data to biological insight — with an emphasis on
+                            reproducibility, modularity, and performance.
+                        </p>
+                        <p class="about-text">
+                            When I'm not writing code or analyzing data, I'm reading about new
+                            sequencing technologies, contributing to open-source bioinformatics projects,
+                            or thinking about how ML can accelerate biological discovery.
+                        </p>
+                        <div class="about-skills">
+                            <h4>Core Competencies</h4>
+                            <div class="skills-cloud">
+                                <span class="skill-pill">Genomics & Transcriptomics</span>
+                                <span class="skill-pill">Pipeline Development (Nextflow, Snakemake)</span>
+                                <span class="skill-pill">Statistical Analysis (R, Python)</span>
+                                <span class="skill-pill">ML for Biological Data</span>
+                                <span class="skill-pill">Cloud Computing (AWS, GCP)</span>
+                                <span class="skill-pill">Containerization (Docker, Singularity)</span>
+                                <span class="skill-pill">Version Control & CI/CD</span>
+                                <span class="skill-pill">Data Visualization</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual" aria-hidden="true">
+                        <div class="code-window">
+                            <div class="code-header">
+                                <div class="code-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <span class="code-title">analysis.nf</span>
+                            </div>
+                            <pre class="code-content"><code><span class="kw">process</span> <span class="fn">ALIGNMENT</span> {
+    <span class="kw">input</span>:
+    <span class="kw">tuple</span> val(sample), path(reads)
+
+    <span class="kw">output</span>:
+    <span class="kw">tuple</span> val(sample), path(<span class="str">"*.bam"</span>)
+
+    <span class="kw">script</span>:
+    <span class="str">"""
+    star --runThreadN \${task.cpus} \\
+         --genomeDir \${refs.star_index} \\
+         --readFilesIn \${reads} \\
+         --outFileNamePrefix \${sample}_ \\
+         --outSAMtype BAM SortedByCoordinate
+    """</span>
+}
+
+<span class="kw">workflow</span> {
+    <span class="kw">samples</span> = Channel.fromPath(<span class="str">"data/*_R{1,2}.fastq.gz"</span>)
+
+    ALIGNMENT(samples)
+
+    ALIGNMENT.out.bam
+        | view { <span class="str">"Aligned: \${it[0]}"</span> }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 id="contact-heading" class="section-title">Let's Collaborate</h2>
+                    <p class="section-description">Open to research collaborations, consulting, and interesting problems in computational biology</p>
+                </header>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:hello@biosainfo.dev" class="contact-link">hello@biosainfo.dev</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.304-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/biosainfo" class="contact-link" target="_blank" rel="noopener">github.com/biosainfo</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                    <rect x="2" y="9" width="4" height="12"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/in/biosainfo" class="contact-link" target="_blank" rel="noopener">linkedin.com/in/biosainfo</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 6v6l4 2"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Availability</h4>
+                                <span class="contact-link">Open to opportunities</span>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a topic</option>
+                                <option value="collaboration">Research Collaboration</option>
+                                <option value="consulting">Consulting Inquiry</option>
+                                <option value="project">Project Discussion</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo" aria-label="biosainfo home">
+                        <svg class="logo-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="footerLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="var(--accent-primary)"/>
+                                    <stop offset="100%" stop-color="var(--accent-secondary)"/>
+                                </linearGradient>
+                            </defs>
+                            <path class="helix-strand-1" d="M12 6 Q18 6 18 12 Q18 18 12 18 Q6 18 6 12 Q6 6 12 6" stroke="url(#footerLogoGradient)" stroke-width="2.5" fill="none"/>
+                            <path class="helix-strand-2" d="M12 18 Q18 18 18 24 Q18 30 12 30 Q6 30 6 24 Q6 18 12 18" stroke="url(#footerLogoGradient)" stroke-width="2.5" fill="none"/>
+                            <path class="helix-strand-3" d="M12 30 Q18 30 18 36 Q18 42 12 42 Q6 42 6 36 Q6 30 12 30" stroke="url(#footerLogoGradient)" stroke-width="2.5" fill="none"/>
+                            <path class="bracket-left" d="M10 10 L6 12 L10 14" stroke="var(--accent-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path class="bracket-right" d="M38 10 L42 12 L38 14" stroke="var(--accent-secondary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path class="bracket-left-2" d="M10 34 L6 36 L10 38" stroke="var(--accent-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path class="bracket-right-2" d="M38 34 L42 36 L38 38" stroke="var(--accent-secondary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <g class="base-pairs" stroke="var(--text-muted)" stroke-width="1.5">
+                                <line x1="12" y1="9" x2="12" y2="15"/>
+                                <line x1="12" y1="21" x2="12" y2="27"/>
+                                <line x1="12" y1="33" x2="12" y2="39"/>
+                            </g>
+                        </svg>
+                        <span>biosainfo</span>
+                    </a>
+                    <p class="footer-tagline">Bioinformatics • Computational Biology • Data Science</p>
+                </div>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="#projects">Projects</a>
+                    <a href="#ideas">Ideas</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="footer-social">
+                    <a href="https://github.com/biosainfo" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.304-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/biosainfo" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:hello@biosainfo.dev" aria-label="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 biosainfo. Built with code and curiosity.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
