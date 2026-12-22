@@ -4,28 +4,28 @@
    ============================================================ */
 
 :root {
-  /* Color System - Scientific palette */
-  --bg-primary: #0a0e14;
-  --bg-secondary: #11171f;
-  --bg-tertiary: #181f2a;
-  --bg-elevated: #1e2836;
+  /* Color System - Deep Scientific palette (Image inspired) */
+  --bg-primary: #081424;
+  --bg-secondary: #0d1b30;
+  --bg-tertiary: #112240;
+  --bg-elevated: #1a365d;
 
-  --card-bg: #141b26;
-  --card-hover: #1c2432;
+  --card-bg: #112240;
+  --card-hover: #1a365d;
 
-  --border-color: #2a3444;
-  --border-hover: #3a485c;
+  --border-color: #234e70;
+  --border-hover: #4299e1;
 
-  --text-primary: #e8edf3;
-  --text-secondary: #a8b4c4;
-  --text-muted: #6a788c;
-  --text-inverse: #0a0e14;
+  --text-primary: #e2e8f0;
+  --text-secondary: #a0aec0;
+  --text-muted: #718096;
+  --text-inverse: #081424;
 
-  /* Accent Colors - DNA-inspired */
-  --accent-primary: #00d4aa;      /* Teal - primary actions */
-  --accent-secondary: #6366f1;    /* Indigo - secondary */
-  --accent-tertiary: #f59e0b;     /* Amber - highlights */
-  --accent-quaternary: #ec4899;   /* Pink - accents */
+  /* Accent Colors */
+  --accent-primary: #63b3ed;      /* Bright Blue - primary actions */
+  --accent-secondary: #4299e1;    /* Lighter Blue */
+  --accent-tertiary: #f6ad55;     /* Amber - highlights */
+  --accent-quaternary: #f687b3;   /* Pink - accents */
 
   /* Semantic */
   --success: #10b981;
@@ -1411,141 +1411,50 @@ body {
 }
 
 /* ============================================================
-   Rolling DNA/RNA Helix Animations
+   Minimal DNA Helix Animations (Image 2 style)
    ============================================================ */
 
-/* Logo animations (nav & footer) */
-.dna-helix-group .dna-strand-1 {
-  animation: dnaRollDown 8s linear infinite;
-}
-.dna-helix-group .dna-strand-2 {
-  animation: dnaRollDown 8s linear infinite;
-  animation-delay: -2.67s;
-}
-.dna-helix-group .dna-strand-3 {
-  animation: dnaRollDown 8s linear infinite;
-  animation-delay: -5.33s;
+.dna-minimal {
+  animation: dnaFloat 6s ease-in-out infinite;
 }
 
-.rna-strand-group .rna-strand {
-  animation: rnaRollUp 10s linear infinite;
+@keyframes dnaFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(2deg); }
 }
 
-.rna-strand-group .rna-bases circle {
-  animation: rnaBasePulse 2s ease-in-out infinite;
-}
-.rna-strand-group .rna-base-1 { animation-delay: 0s; }
-.rna-strand-group .rna-base-2 { animation-delay: -0.5s; }
-.rna-strand-group .rna-base-3 { animation-delay: -1s; }
-
-/* Hero animations */
-.dna-helix-hero .dna-strand-left {
-  animation: dnaRollDown 12s linear infinite;
-}
-.dna-helix-hero .dna-strand-right {
-  animation: dnaRollDown 12s linear infinite;
-  animation-delay: -4s;
+.dna-double-helix {
+  animation: dnaRotate 20s linear infinite;
+  transform-origin: center;
 }
 
-.dna-helix-hero .dna-pairs line {
-  animation: heroPairFlow 3s ease-in-out infinite;
-}
-.dna-helix-hero .hero-bp-1 { animation-delay: 0s; }
-.dna-helix-hero .hero-bp-2 { animation-delay: -0.5s; }
-.dna-helix-hero .hero-bp-3 { animation-delay: -1s; }
-.dna-helix-hero .hero-bp-4 { animation-delay: -1.5s; }
-.dna-helix-hero .hero-bp-5 { animation-delay: -2s; }
-.dna-helix-hero .hero-bp-6 { animation-delay: -2.5s; }
-
-.rna-strand-hero .rna-strand {
-  animation: rnaRollUp 14s linear infinite;
+@keyframes dnaRotate {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
 }
 
-.rna-strand-hero .rna-bases circle {
-  animation: rnaBasePulse 2.5s ease-in-out infinite;
-}
-.rna-strand-hero .hero-rna-base-1 { animation-delay: 0s; }
-.rna-strand-hero .hero-rna-base-2 { animation-delay: -0.4s; }
-.rna-strand-hero .hero-rna-base-3 { animation-delay: -0.8s; }
-.rna-strand-hero .hero-rna-base-4 { animation-delay: -1.2s; }
-.rna-strand-hero .hero-rna-base-5 { animation-delay: -1.6s; }
-
-/* Footer logo animations */
-.footer-logo .dna-strand-1 {
-  animation: dnaRollDown 8s linear infinite;
-}
-.footer-logo .dna-strand-2 {
-  animation: dnaRollDown 8s linear infinite;
-  animation-delay: -2.67s;
-}
-.footer-logo .dna-strand-3 {
-  animation: dnaRollDown 8s linear infinite;
-  animation-delay: -5.33s;
+.dna-double-helix text {
+  animation: textPulse 4s ease-in-out infinite;
 }
 
-.footer-logo .rna-strand {
-  animation: rnaRollUp 10s linear infinite;
+@keyframes textPulse {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.1); }
 }
 
-.footer-logo .rna-bases circle {
-  animation: rnaBasePulse 2s ease-in-out infinite;
-}
-.footer-logo .rna-base-1 { animation-delay: 0s; }
-.footer-logo .rna-base-2 { animation-delay: -0.5s; }
-.footer-logo .rna-base-3 { animation-delay: -1s; }
-
-/* Keyframes for rolling animations */
-@keyframes dnaRollDown {
-  0% {
-    stroke-dashoffset: 0;
-    transform: translateY(0);
-  }
-  100% {
-    stroke-dashoffset: 1000;
-    transform: translateY(0);
-  }
+.dna-double-helix circle {
+  animation: glowPulse 3s ease-in-out infinite;
 }
 
-@keyframes rnaRollUp {
-  0% {
-    stroke-dashoffset: 0;
-  }
-  100% {
-    stroke-dashoffset: -1000;
-  }
+@keyframes glowPulse {
+  0%, 100% { filter: drop-shadow(0 0 2px white); opacity: 0.7; }
+  50% { filter: drop-shadow(0 0 8px white); opacity: 1; }
 }
 
-@keyframes heroPairFlow {
-  0%, 100% {
-    opacity: 0.3;
-    stroke-width: 1.5;
-  }
-  50% {
-    opacity: 0.9;
-    stroke-width: 2.5;
-    stroke: var(--accent-primary);
-  }
-}
-
-@keyframes rnaBasePulse {
-  0%, 100% {
-    r: 2.5;
-    opacity: 0.6;
-  }
-  50% {
-    r: 4;
-    opacity: 1;
-  }
-}
-
-/* Logo hover spin animation */
-@keyframes logoSpin {
-  0% { transform: rotate(0deg) scale(1); }
-  50% { transform: rotate(180deg) scale(1.1); }
-  100% { transform: rotate(360deg) scale(1); }
-}
-
-.nav-logo:hover .logo-mark,
-.footer-logo:hover .logo-mark {
-  animation: logoSpin 0.6s ease;
+/* Base Styles Update for deep blue image aesthetic */
+:root {
+  --bg-primary: #0b1120;
+  --bg-secondary: #0f172a;
+  --accent-primary: #38bdf8;
+  --accent-secondary: #818cf8;
 }
