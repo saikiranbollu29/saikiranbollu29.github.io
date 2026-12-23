@@ -573,10 +573,95 @@ body {
   align-items: center;
 }
 
-.dna-animation {
+/* ---- Hand + helix scene ---- */
+.helix-hand-scene {
+  position: relative;
   width: 100%;
-  max-width: 400px;
-  aspect-ratio: 1 / 1.6;
+  max-width: 460px;
+  filter: drop-shadow(0 0 40px rgba(56, 189, 248, 0.25));
+}
+
+.helix-hand-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+/* gentle float for the whole scene */
+.helix-hand-scene {
+  animation: sceneFloat 9s ease-in-out infinite;
+}
+
+@keyframes sceneFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+/* helix strands breathe/shift to suggest rotation */
+.hero-helix .helix-strand-a {
+  animation: strandShiftA 6s ease-in-out infinite;
+}
+.hero-helix .helix-strand-b {
+  animation: strandShiftB 6s ease-in-out infinite;
+}
+
+@keyframes strandShiftA {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(10px); }
+}
+@keyframes strandShiftB {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-10px); }
+}
+
+/* base-pair rungs pulse */
+.hero-helix g stroke {
+  animation: rungGlow 4s ease-in-out infinite;
+}
+@keyframes rungGlow {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 0.95; }
+}
+
+/* nucleotide nodes twinkle */
+.helix-nodes circle {
+  animation: nodeTwinkle 3.2s ease-in-out infinite;
+}
+.helix-nodes circle:nth-child(2) { animation-delay: -0.5s; }
+.helix-nodes circle:nth-child(3) { animation-delay: -1s; }
+.helix-nodes circle:nth-child(4) { animation-delay: -1.5s; }
+.helix-nodes circle:nth-child(5) { animation-delay: -2s; }
+.helix-nodes circle:nth-child(6) { animation-delay: -2.5s; }
+
+@keyframes nodeTwinkle {
+  0%, 100% { opacity: 0.5; r: 3; }
+  50% { opacity: 1; r: 5; }
+}
+
+/* sparkles drift */
+.helix-sparks circle {
+  animation: sparkDrift 5s ease-in-out infinite;
+}
+.helix-sparks circle:nth-child(2) { animation-delay: -0.8s; }
+.helix-sparks circle:nth-child(3) { animation-delay: -1.6s; }
+.helix-sparks circle:nth-child(4) { animation-delay: -2.4s; }
+.helix-sparks circle:nth-child(5) { animation-delay: -3.2s; }
+.helix-sparks circle:nth-child(6) { animation-delay: -4s; }
+
+@keyframes sparkDrift {
+  0%, 100% { opacity: 0.2; transform: translateY(0); }
+  50% { opacity: 0.9; transform: translateY(-6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .helix-hand-scene,
+  .hero-helix .helix-strand-a,
+  .hero-helix .helix-strand-b,
+  .helix-nodes circle,
+  .helix-sparks circle {
+    animation: none !important;
+  }
 }
 
 .dna-svg {

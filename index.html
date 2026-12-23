@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="biosainfo - Bioinformatics portfolio showcasing projects, research, and ideas at the intersection of biology and computation">
-    <title>biosainfo | Bioinformatics Portfolio</title>
+    <meta name="description" content="Biosainfo - Bioinformatics portfolio showcasing projects, research, and ideas at the intersection of biology and computation">
+    <title>Biosainfo | Bioinformatics Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -15,48 +15,26 @@
 
     <!-- Navigation -->
     <nav class="nav" role="navigation" aria-label="Main navigation">
-        <a href="#" class="nav-logo" aria-label="biosainfo home">
-            <svg class="logo-mark" viewBox="0 0 100 150" fill="none" aria-hidden="true">
+        <a href="#" class="nav-logo" aria-label="Biosainfo home">
+            <svg class="logo-mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
                 <defs>
-                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" stop-color="#4ade80" />
-                        <stop offset="100%" stop-color="#fbbf24" />
+                    <linearGradient id="glowGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+                        <stop offset="0%" stop-color="#38bdf8"/>
+                        <stop offset="50%" stop-color="#818cf8"/>
+                        <stop offset="100%" stop-color="#c084fc"/>
                     </linearGradient>
-                    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" stop-color="#fbbf24" />
-                        <stop offset="100%" stop-color="#ec4899" />
-                    </linearGradient>
+                    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="3" result="blur" />
+                        <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                    </filter>
                 </defs>
-
-                <g class="dna-minimal">
-                    <!-- Top rounded shapes -->
-                    <rect x="20" y="10" width="30" height="40" rx="15" stroke="url(#grad1)" stroke-width="3" />
-                    <rect x="50" y="15" width="30" height="40" rx="15" stroke="url(#grad2)" stroke-width="3" />
-
-                    <!-- Rungs -->
-                    <g stroke="#e2e8f0" stroke-width="1" opacity="0.3">
-                        <line x1="35" y1="20" x2="65" y2="25" />
-                        <line x1="35" y1="30" x2="65" y2="35" />
-                        <line x1="35" y1="40" x2="65" y2="45" />
-
-                        <line x1="35" y1="60" x2="65" y2="60" />
-                        <line x1="35" y1="75" x2="65" y2="75" />
-                        <line x1="35" y1="90" x2="65" y2="90" />
-                    </g>
-
-                    <!-- Bottom dashed shape -->
-                    <rect x="35" y="105" width="30" height="35" rx="15" stroke="url(#grad2)" stroke-width="2" stroke-dasharray="5 3" />
-
-                    <!-- Central dots -->
-                    <g fill="#f59e0b">
-                        <circle cx="50" cy="85" r="3" />
-                        <circle cx="50" cy="100" r="3" />
-                        <circle cx="50" cy="115" r="3" />
-                        <circle cx="50" cy="130" r="3" />
-                    </g>
-                </g>
+                <!-- Stylized glowing hand & helix logo mark -->
+                <path d="M50 85 C45 70, 35 60, 40 45 C42 40, 48 42, 50 48 C52 42, 58 40, 60 45 C65 60, 55 70, 50 85 Z" fill="url(#glowGrad)" opacity="0.8" filter="url(#glow)"/>
+                <path d="M50 45 Q 55 30 50 15 Q 45 30 50 45" stroke="#38bdf8" stroke-width="2.5" fill="none" filter="url(#glow)"/>
+                <path d="M47 22 Q 53 25 47 28" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M53 32 Q 47 35 53 38" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
             </svg>
-            <span class="logo-text">biosainfo</span>
+            <span class="logo-text">Biosainfo</span>
         </a>
         <ul class="nav-links">
             <li><a href="#projects">Projects</a></li>
@@ -122,62 +100,207 @@
             </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
-            <div class="dna-animation">
-                <svg class="dna-svg" viewBox="0 0 300 400" fill="none">
+            <div class="helix-hand-scene">
+                <svg class="helix-hand-svg" viewBox="0 0 520 620" fill="none">
                     <defs>
-                        <linearGradient id="helixGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-                            <stop offset="0%" stop-color="#4ade80"/>
-                            <stop offset="100%" stop-color="#3b82f6"/>
+                        <!-- Helix gradient: teal -> blue -> magenta -->
+                        <linearGradient id="helixA" x1="0%" y1="100%" x2="0%" y2="0%">
+                            <stop offset="0%" stop-color="#22d3ee"/>
+                            <stop offset="45%" stop-color="#3b82f6"/>
+                            <stop offset="100%" stop-color="#c084fc"/>
                         </linearGradient>
-                        <linearGradient id="helixGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-                            <stop offset="0%" stop-color="#fbbf24"/>
-                            <stop offset="100%" stop-color="#ec4899"/>
+                        <linearGradient id="helixB" x1="0%" y1="100%" x2="0%" y2="0%">
+                            <stop offset="0%" stop-color="#06b6d4"/>
+                            <stop offset="45%" stop-color="#a855f7"/>
+                            <stop offset="100%" stop-color="#f472b6"/>
                         </linearGradient>
+                        <!-- Hand gradient -->
+                        <linearGradient id="handGrad" x1="10%" y1="0%" x2="90%" y2="100%">
+                            <stop offset="0%" stop-color="#0ea5e9"/>
+                            <stop offset="50%" stop-color="#1d4ed8"/>
+                            <stop offset="100%" stop-color="#0c2a63"/>
+                        </linearGradient>
+                        <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#22d3ee"/>
+                            <stop offset="60%" stop-color="#3b82f6"/>
+                            <stop offset="100%" stop-color="#a855f7"/>
+                        </linearGradient>
+                        <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.95"/>
+                            <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.45"/>
+                            <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0"/>
+                        </radialGradient>
+                        <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feGaussianBlur stdDeviation="7" result="b"/>
+                            <feMerge>
+                                <feMergeNode in="b"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                        <filter id="bigGlow" x="-80%" y="-80%" width="260%" height="260%">
+                            <feGaussianBlur stdDeviation="16"/>
+                        </filter>
                     </defs>
 
-                    <!-- Animated Normal Graphical DNA Helix -->
-                    <g class="dna-double-helix">
-                        <!-- Strand 1 -->
-                        <path d="M 100 20 Q 200 80 100 140 Q 0 200 100 260 Q 200 320 100 380" stroke="url(#helixGrad1)" stroke-width="6" fill="none" stroke-linecap="round"/>
-                        <!-- Strand 2 -->
-                        <path d="M 100 140 Q 0 200 100 260 Q 200 320 100 380 Q 0 440 100 500" stroke="url(#helixGrad2)" stroke-width="6" fill="none" stroke-linecap="round"/>
+                    <!-- Background ambient glow -->
+                    <ellipse cx="260" cy="330" rx="220" ry="250" fill="url(#coreGlow)" opacity="0.55"/>
 
-                        <!-- Base Pairs with ATCGU Labels -->
-                        <g stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4">
-                            <line x1="60" y1="50" x2="140" y2="90"/>
-                            <line x1="80" y1="140" x2="120" y2="170"/>
-                            <line x1="60" y1="230" x2="140" y2="200"/>
-                            <line x1="80" y1="300" x2="120" y2="330"/>
-                            <line x1="60" y1="360" x2="140" y2="390"/>
+                    <!-- Orbital rings (behind) -->
+                    <g stroke="url(#ringGrad)" fill="none" opacity="0.75">
+                        <ellipse cx="260" cy="330" rx="212" ry="212" stroke-width="1.5" stroke-dasharray="260 900" transform="rotate(-18 260 330)"/>
+                        <ellipse cx="260" cy="330" rx="240" ry="130" stroke-width="1.5" stroke-dasharray="180 700" transform="rotate(24 260 330)"/>
+                    </g>
+
+                    <!-- Floating science glyphs (background, faint) -->
+                    <g stroke="#3b82f6" stroke-width="1.2" fill="none" opacity="0.32">
+                        <!-- molecules left -->
+                        <circle cx="76" cy="380" r="9"/>
+                        <circle cx="112" cy="352" r="6"/>
+                        <circle cx="104" cy="408" r="5"/>
+                        <line x1="84" y1="376" x2="107" y2="356"/>
+                        <line x1="82" y1="386" x2="101" y2="404"/>
+                        <!-- molecules right -->
+                        <circle cx="432" cy="300" r="8"/>
+                        <circle cx="466" cy="328" r="5"/>
+                        <circle cx="455" cy="278" r="4"/>
+                        <line x1="439" y1="305" x2="462" y2="324"/>
+                        <line x1="437" y1="295" x2="453" y2="281"/>
+                        <!-- bar chart + monitor -->
+                        <rect x="398" y="392" width="72" height="46" rx="4"/>
+                        <line x1="418" y1="432" x2="418" y2="410"/>
+                        <line x1="430" y1="432" x2="430" y2="400"/>
+                        <line x1="442" y1="432" x2="442" y2="418"/>
+                        <line x1="454" y1="432" x2="454" y2="406"/>
+                    </g>
+                    <!-- binary strings -->
+                    <g font-family="JetBrains Mono" font-size="10" fill="#3b82f6" opacity="0.3">
+                        <text x="120" y="270">1 0 1 1 0 1 0 0 1 0</text>
+                        <text x="132" y="286">0 1 0 0 1 1 0 1 0 1</text>
+                        <text x="132" y="302">1 1 0 1 0 0 1 0 1 1</text>
+                        <text x="378" y="252">1 0 1 0 1 1 0 1 0 0</text>
+                        <text x="386" y="268">0 1 0 1 1 0 0 1 0 1</text>
+                        <text x="396" y="284">1 0 0 1 0 1 1 0 1 0</text>
+                    </g>
+
+                    <!-- ===== Glowing DNA helix rising from the hand ===== -->
+                    <g class="hero-helix" filter="url(#softGlow)">
+                        <!-- back strand -->
+                        <path class="helix-strand-b"
+                              d="M243 300 C300 262 318 224 262 186 C206 148 200 108 258 74 C316 40 322 8 286 -14"
+                              stroke="url(#helixB)" stroke-width="7" fill="none" stroke-linecap="round"/>
+                        <!-- front strand -->
+                        <path class="helix-strand-a"
+                              d="M277 300 C220 262 202 224 258 186 C314 148 320 108 262 74 C204 40 198 8 234 -14"
+                              stroke="url(#helixA)" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+                        <!-- base-pair rungs -->
+                        <g stroke="#93c5fd" stroke-width="2.5" opacity="0.85">
+                            <line x1="253" y1="288" x2="267" y2="284"/>
+                            <line x1="244" y1="264" x2="276" y2="256"/>
+                            <line x1="243" y1="240" x2="277" y2="232"/>
+                            <line x1="250" y1="216" x2="270" y2="208"/>
+                            <line x1="263" y1="192" x2="257" y2="184"/>
+                            <line x1="276" y1="166" x2="244" y2="158"/>
+                            <line x1="277" y1="142" x2="243" y2="134"/>
+                            <line x1="270" y1="118" x2="250" y2="110"/>
+                            <line x1="257" y1="94" x2="263" y2="86"/>
+                            <line x1="244" y1="68" x2="276" y2="60"/>
+                            <line x1="243" y1="44" x2="277" y2="36"/>
+                            <line x1="250" y1="20" x2="270" y2="12"/>
                         </g>
 
-                        <!-- Nucleotides (A, T, C, G, U) -->
-                        <g font-family="JetBrains Mono" font-weight="bold" font-size="14">
-                            <text x="45" y="55" fill="#4ade80">A</text>
-                            <text x="150" y="95" fill="#f87171">T</text>
-
-                            <text x="65" y="145" fill="#38bdf8">C</text>
-                            <text x="130" y="175" fill="#fbbf24">G</text>
-
-                            <text x="45" y="235" fill="#fbbf24">G</text>
-                            <text x="150" y="205" fill="#38bdf8">C</text>
-
-                            <text x="65" y="305" fill="#ec4899">U</text>
-                            <text x="130" y="335" fill="#4ade80">A</text>
-                        </g>
-
-                        <!-- Glowing Nodes -->
-                        <g fill="#ffffff">
-                            <circle cx="60" cy="50" r="5" filter="drop-shadow(0 0 6px #4ade80)"/>
-                            <circle cx="140" cy="90" r="5" filter="drop-shadow(0 0 6px #f87171)"/>
-                            <circle cx="80" cy="140" r="5" filter="drop-shadow(0 0 6px #38bdf8)"/>
-                            <circle cx="120" cy="170" r="5" filter="drop-shadow(0 0 6px #fbbf24)"/>
-                            <circle cx="60" cy="230" r="5" filter="drop-shadow(0 0 6px #fbbf24)"/>
-                            <circle cx="140" cy="200" r="5" filter="drop-shadow(0 0 6px #38bdf8)"/>
-                            <circle cx="80" cy="300" r="5" filter="drop-shadow(0 0 6px #ec4899)"/>
-                            <circle cx="120" cy="330" r="5" filter="drop-shadow(0 0 6px #4ade80)"/>
+                        <!-- glowing nucleotide nodes -->
+                        <g class="helix-nodes">
+                            <circle cx="243" cy="264" r="3.5" fill="#e0f2fe"/>
+                            <circle cx="277" cy="232" r="3.5" fill="#e0f2fe"/>
+                            <circle cx="250" cy="216" r="3.5" fill="#e0f2fe"/>
+                            <circle cx="276" cy="166" r="3.5" fill="#e0f2fe"/>
+                            <circle cx="243" cy="134" r="3.5" fill="#e0f2fe"/>
+                            <circle cx="257" cy="94" r="3.5" fill="#e0f2fe"/>
                         </g>
                     </g>
+
+                    <!-- Sparkles around helix -->
+                    <g class="helix-sparks" fill="#bae6fd">
+                        <circle cx="330" cy="120" r="2"/>
+                        <circle cx="196" cy="150" r="1.6"/>
+                        <circle cx="352" cy="210" r="2.2"/>
+                        <circle cx="176" cy="240" r="1.8"/>
+                        <circle cx="316" cy="62" r="1.6"/>
+                        <circle cx="212" cy="60" r="2"/>
+                        <circle cx="344" cy="300" r="1.6"/>
+                    </g>
+
+                    <!-- ===== Hand silhouette (stylized, glowing) ===== -->
+                    <g class="hero-hand">
+                        <!-- soft rim light behind hand -->
+                        <path d="M196 604 C176 540 192 470 214 424 C228 394 250 372 268 356
+                                 C282 344 300 344 312 356 C326 370 330 396 326 420
+                                 C322 446 310 470 316 492 C322 514 340 522 350 540
+                                 C362 562 358 590 344 610 Z"
+                              fill="url(#handGrad)" opacity="0.45" filter="url(#bigGlow)"/>
+
+                        <!-- main hand body -->
+                        <path d="M198 608 C180 546 196 476 216 430
+                                 C231 396 254 374 271 358
+                                 C285 345 300 344 311 355
+                                 C324 368 327 392 323 415
+                                 C319 440 307 464 313 487
+                                 C319 509 337 518 347 536
+                                 C359 558 355 586 341 608 Z"
+                              fill="url(#handGrad)" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.55"/>
+
+                        <!-- index finger reaching up (holds helix) -->
+                        <path d="M271 358 C264 332 258 306 260 282
+                                 C261 268 270 264 276 272
+                                 C285 284 287 310 291 336
+                                 C294 352 288 360 280 362 Z"
+                              fill="url(#handGrad)" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.5"/>
+
+                        <!-- thumb -->
+                        <path d="M311 355 C324 342 344 330 358 334
+                                 C370 338 372 350 360 358
+                                 C346 367 330 371 322 376 Z"
+                              fill="url(#handGrad)" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.5"/>
+
+                        <!-- knuckle crease lines -->
+                        <g stroke="#7dd3fc" stroke-width="1" opacity="0.4" fill="none">
+                            <path d="M236 452 C250 444 268 444 280 452"/>
+                            <path d="M242 496 C256 488 274 488 288 496"/>
+                            <path d="M252 540 C266 532 284 534 296 542"/>
+                            <path d="M266 578 C280 570 296 572 308 580"/>
+                        </g>
+
+                        <!-- circuit traces on wrist -->
+                        <g stroke="#67e8f9" stroke-width="1.1" opacity="0.7" fill="none">
+                            <path d="M236 576 L236 548 L252 532"/>
+                            <path d="M266 584 L266 556 L284 540"/>
+                            <path d="M292 596 L292 568 L308 552"/>
+                        </g>
+                        <g fill="#67e8f9">
+                            <circle cx="236" cy="548" r="2"/>
+                            <circle cx="266" cy="556" r="2"/>
+                            <circle cx="292" cy="568" r="2"/>
+                            <circle cx="252" cy="532" r="1.6"/>
+                            <circle cx="284" cy="540" r="1.6"/>
+                            <circle cx="308" cy="552" r="1.6"/>
+                        </g>
+
+                        <!-- digital pixels at bottom -->
+                        <g fill="#38bdf8" opacity="0.55">
+                            <rect x="196" y="586" width="6" height="6"/>
+                            <rect x="208" y="596" width="4" height="4"/>
+                            <rect x="188" y="572" width="4" height="4"/>
+                            <rect x="322" y="592" width="5" height="5"/>
+                            <rect x="334" y="580" width="4" height="4"/>
+                        </g>
+                    </g>
+
+                    <!-- fore-ring passing in front of hand -->
+                    <ellipse cx="262" cy="352" rx="150" ry="44"
+                             stroke="url(#ringGrad)" stroke-width="2.5"
+                             stroke-dasharray="90 400" transform="rotate(16 262 352)"
+                             opacity="0.9" filter="url(#softGlow)"/>
                 </svg>
             </div>
         </div>
@@ -678,39 +801,25 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <a href="#" class="footer-logo" aria-label="biosainfo home">
-                        <svg class="logo-mark" viewBox="0 0 100 150" fill="none" aria-hidden="true">
+                    <a href="#" class="footer-logo" aria-label="Biosainfo home">
+                        <svg class="logo-mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
                             <defs>
-                                <linearGradient id="footerGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-                                    <stop offset="0%" stop-color="#4ade80" />
-                                    <stop offset="100%" stop-color="#fbbf24" />
+                                <linearGradient id="footerGlowGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+                                    <stop offset="0%" stop-color="#38bdf8"/>
+                                    <stop offset="50%" stop-color="#818cf8"/>
+                                    <stop offset="100%" stop-color="#c084fc"/>
                                 </linearGradient>
-                                <linearGradient id="footerGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-                                    <stop offset="0%" stop-color="#fbbf24" />
-                                    <stop offset="100%" stop-color="#ec4899" />
-                                </linearGradient>
+                                <filter id="footerGlow" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feGaussianBlur stdDeviation="3" result="blur" />
+                                    <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                                </filter>
                             </defs>
-                            <g class="dna-minimal">
-                                <rect x="20" y="10" width="30" height="40" rx="15" stroke="url(#footerGrad1)" stroke-width="3" />
-                                <rect x="50" y="15" width="30" height="40" rx="15" stroke="url(#footerGrad2)" stroke-width="3" />
-                                <g stroke="#e2e8f0" stroke-width="1" opacity="0.3">
-                                    <line x1="35" y1="20" x2="65" y2="25" />
-                                    <line x1="35" y1="30" x2="65" y2="35" />
-                                    <line x1="35" y1="40" x2="65" y2="45" />
-                                    <line x1="35" y1="60" x2="65" y2="60" />
-                                    <line x1="35" y1="75" x2="65" y2="75" />
-                                    <line x1="35" y1="90" x2="65" y2="90" />
-                                </g>
-                                <rect x="35" y="105" width="30" height="35" rx="15" stroke="url(#footerGrad2)" stroke-width="2" stroke-dasharray="5 3" />
-                                <g fill="#f59e0b">
-                                    <circle cx="50" cy="85" r="3" />
-                                    <circle cx="50" cy="100" r="3" />
-                                    <circle cx="50" cy="115" r="3" />
-                                    <circle cx="50" cy="130" r="3" />
-                                </g>
-                            </g>
+                            <path d="M50 85 C45 70, 35 60, 40 45 C42 40, 48 42, 50 48 C52 42, 58 40, 60 45 C65 60, 55 70, 50 85 Z" fill="url(#footerGlowGrad)" opacity="0.8" filter="url(#footerGlow)"/>
+                            <path d="M50 45 Q 55 30 50 15 Q 45 30 50 45" stroke="#38bdf8" stroke-width="2.5" fill="none" filter="url(#footerGlow)"/>
+                            <path d="M47 22 Q 53 25 47 28" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M53 32 Q 47 35 53 38" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
                         </svg>
-                        <span>biosainfo</span>
+                        <span>Biosainfo</span>
                     </a>
                     <p class="footer-tagline">Bioinformatics • Computational Biology • Data Science</p>
                 </div>
